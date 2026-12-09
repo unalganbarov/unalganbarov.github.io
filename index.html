@@ -3,46 +3,81 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Unal Ganbarov — Computer Engineering student at ADA University.">
-  <title>Unal Ganbarov | Portfolio</title>
+  <meta name="description" content="The personal portfolio of Unal Ganbarov, Computer Engineering student at ADA University.">
+  <title>Unal Ganbarov | Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
-  <script src="assets/js/main.js" defer></script>
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="index.html">UNAL<span>GANBAROV</span></a>
-    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-    <nav class="nav-links" aria-label="Main navigation">
-      <a class="active" href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="projects.html">Projects</a>
-    </nav>
-  </header>
-  <main>
-    <section class="hero container">
-      <div class="hero-copy">
-        <p class="eyebrow">COMPUTER ENGINEERING STUDENT · ADA UNIVERSITY</p>
-        <h1>Hi, I'm <span class="accent">Unal Ganbarov.</span></h1>
-        <p class="hero-text">I study Computer Engineering at ADA University. This portfolio is where I document the projects I work on, the skills I build, and what I learn along the way.</p>
-        <div class="button-row">
-          <a class="button primary" href="projects.html">Explore my projects</a>
-          <a class="button secondary" href="about.html">More about me</a>
-        </div>
-      </div>
-      <div class="portrait-wrap">
-        <img class="portrait" src="assets/images/profile-placeholder.svg" alt="Profile photo placeholder — replace with Unal's photo">
-        <span class="portrait-note">Unal Ganbarov · ADA University</span>
-      </div>
-    </section>
-    <section class="quick-facts container">
-      <article><strong>01</strong><span>Computer Engineering</span><p>Learning how hardware, software, and systems work together.</p></article>
-      <article><strong>02</strong><span>Learning by building</span><p>Using coursework and projects to turn concepts into practice.</p></article>
-      <article><strong>03</strong><span>Progress over time</span><p>This portfolio will grow as I complete more projects and gain experience.</p></article>
-    </section>
-  </main>
-  <footer class="site-footer">
-    <p>© <span id="year"></span> Unal Ganbarov · SITE 1101</p>
-    <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub profile">GitHub ↗</a>
-  </footer>
+<header class="site-header">
+  <a class="brand" href="index.html">UG<span>.</span></a>
+  <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  <nav class="nav">
+    <a class="active" href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+<main>
+  <section class="hero home-hero">
+    <div class="hero-photo-wrap">
+      <img class="hero-photo" src="assets/images/profile.jpg" alt="Portrait of Unal Ganbarov">
+    </div>
+    <p class="eyebrow">COMPUTER ENGINEERING STUDENT · ADA UNIVERSITY</p>
+    <h1>Welcome to My Website</h1>
+    <p class="hero-intro">My name is <strong>Unal Ganbarov</strong>. I am currently studying Computer Engineering at ADA University, where I am building my knowledge in technology, programming, and problem-solving.</p>
+    <div class="hero-actions">
+      <a class="button button-primary" href="about.html">Learn More About Me</a>
+      <a class="button button-outline" href="projects.html">View My Projects</a>
+    </div>
+    <div class="hero-note"><span class="note-line"></span> Always learning, always moving forward.</div>
+  </section>
+
+  <section class="home-strip section">
+    <div><span class="eyebrow">A LITTLE ABOUT ME</span><h2>Technology is my field.<br><em>Growth is my mindset.</em></h2></div>
+    <p>From my first school experiences to university projects, every stage has taught me something new. This website is a snapshot of that journey — the milestones, interests, and projects that continue to shape me.</p>
+    <a class="text-link" href="about.html">Explore my journey</a>
+  </section>
+  <section class="section featured">
+    <div class="section-heading">
+      <div><span class="eyebrow">WHAT I HAVE BEEN WORKING ON</span><h2>Selected Projects</h2></div>
+      <a class="text-link" href="projects.html">See all projects</a>
+    </div>
+    <div class="project-preview-grid">
+      <a class="preview-card" href="projects.html#logic-gates"><img src="assets/images/project1.jpg" alt="Logic gates breadboard project"><div><span>PROJECT 01</span><h3>Building Logic Gates</h3><p>Exploring the foundations of digital logic through hands-on circuits.</p></div></a>
+      <a class="preview-card" href="projects.html#bug-arena"><img src="assets/images/project2.jpg" alt="Teaching and learning activity"><div><span>PROJECT 02</span><h3>MakeCode Bug Arena</h3><p>Sharing computational thinking through an interactive learning activity.</p></div></a>
+    </div>
+  </section>
+</main>
+<footer class="site-footer site-footer-full">
+  <div class="footer-grid">
+    <div class="footer-column footer-about">
+      <a class="footer-brand" href="index.html">Unal Ganbarov<span>.</span></a>
+      <p>A personal space for my journey in technology, learning, and life. Always curious, always building.</p>
+      <p class="footer-university">Computer Engineering · ADA University</p>
+    </div>
+    <div class="footer-column">
+      <h3>Explore</h3>
+      <a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a>
+    </div>
+    <div class="footer-column">
+      <h3>Get in touch</h3>
+      <a href="mailto:unalqenberov45@gmail.com">unalqenberov45@gmail.com</a>
+      <a href="tel:+994102221010">+994 10 222 10 10</a>
+      <a href="https://www.linkedin.com/in/unal-ganbarov-b5433a406/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+      <span>Code Academy · AI Programming</span>
+    </div>
+    <div class="footer-column footer-repository">
+      <h3>Find me online</h3>
+      <a href="https://github.com/unalganbarov" target="_blank" rel="noreferrer">GitHub Repository ↗</a>
+      <p>Thanks for stopping by. Let’s connect and create something meaningful.</p>
+    </div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 Unal Ganbarov. All rights reserved.</span><span>Designed with curiosity · Built with purpose.</span></div>
+</footer>
+<script src="assets/js/main.js"></script>
 </body>
 </html>
