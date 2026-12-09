@@ -1,63 +1,133 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Unal Ganbarov | About</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Learn about Unal Ganbarov's education, skills, interests, and goals.">
+  <title>About — Unal Ganbarov</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-<header class="site-header"><a class="brand" href="index.html">UG<span>.</span></a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><nav class="nav"><a href="index.html">Home</a><a class="active" href="about.html">About</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a></nav></header>
-<main>
-  <section class="page-hero"><span class="eyebrow">MY STORY · MY PROGRESS</span><h1>A journey built <em>one level at a time.</em></h1><p>Every experience adds a new skill, a new perspective, or a new goal. Explore the milestones that have shaped who I am today.</p></section>
-  <section class="journey section">
-    <div class="journey-intro"><div><span class="eyebrow">PLAYER PROFILE</span><h2>Unal Ganbarov</h2><p class="muted">Computer Engineering student · Lifelong learner</p></div><div class="progress-box"><div class="progress-label"><span>MY JOURNEY</span><strong>LEVEL 05</strong></div><div class="progress-track"><span></span></div><small>Still in progress — the next level is waiting.</small></div></div>
-    <div class="level-list">
-      <article class="level-card unlocked">
-        <div class="level-number">01</div><div class="level-content"><div class="level-meta"><span class="level-tag">LEVEL UNLOCKED</span><span>THE BEGINNING</span></div><h3>Where it all started</h3><p>My educational journey began in Ağdam, where I studied at Secondary School No. 18 until the second grade. I then continued my education in Baku at Secondary School No. 258, where I studied through the eleventh grade. These early years laid the foundation for my curiosity, discipline, and ambition.</p><div class="skill-chips"><span>Curiosity</span><span>Discipline</span><span>Adaptability</span></div></div><div class="level-icon">✦</div>
-      </article>
-      <article class="level-card unlocked">
-        <div class="level-number">02</div><div class="level-content"><div class="level-meta"><span class="level-tag">LEVEL UNLOCKED</span><span>EDUCATION</span></div><h3>A goal turned into an achievement</h3><p>After preparing for the national university entrance examinations, I achieved a score of <strong>659.7</strong> and earned admission to ADA University in the Computer Engineering programme with a state-funded place. This milestone strengthened my belief in consistent effort and long-term goals.</p><p class="inline-link">Currently studying at <a href="https://www.ada.edu.az/" target="_blank" rel="noreferrer">ADA University ↗</a></p></div><div class="level-icon">🎓</div>
-      </article>
-      <article class="level-card unlocked">
-        <div class="level-number">03</div><div class="level-content"><div class="level-meta"><span class="level-tag">LEVEL UNLOCKED</span><span>SKILLS &amp; GROWTH</span></div><h3>Learning beyond the classroom</h3><p>I hold a Microsoft Office certificate and am currently studying AI-assisted programming at Code Academy. I have experience with C# and Python and continue to develop my programming skills through practice and projects. I am also learning Russian and exploring topics related to financial markets, including ETFs and digital assets.</p><p class="inline-link"><a href="https://drive.google.com/file/d/1UCGAQLsxNLCtf-oxM0RLvckrXa7k2M4t/view" target="_blank" rel="noreferrer">View my Microsoft Office certificate ↗</a> · <a href="https://code.edu.az/" target="_blank" rel="noreferrer">Code Academy ↗</a></p><div class="skill-chips"><span>C#</span><span>Python</span><span>Microsoft Office</span><span>AI-assisted programming</span><span>Russian — learning</span></div></div><div class="level-icon">⌘</div>
-      </article>
-      <article class="level-card unlocked">
-        <div class="level-number">04</div><div class="level-content"><div class="level-meta"><span class="level-tag">LEVEL UNLOCKED</span><span>ACHIEVEMENTS &amp; INTERESTS</span></div><h3>More than code</h3><p>Sport has always been an important part of my life. I have practised judo, wrestling, boxing, kickboxing, and swimming, and I currently focus on fitness. I enjoy both watching and playing football, reading books — especially Sherlock Holmes stories — and challenging myself with new interests.</p><p>These experiences have helped me value persistence, teamwork, self-discipline, and the importance of staying curious.</p><div class="skill-chips"><span>Sports &amp; fitness</span><span>Football</span><span>Reading</span><span>Continuous learning</span></div></div><div class="level-icon">🏅</div>
-      </article>
-      <article class="level-card future">
-        <div class="level-number">05</div><div class="level-content"><div class="level-meta"><span class="level-tag">NEXT LEVEL</span><span>THE FUTURE</span></div><h3>To be continued...</h3><p>My next goal is to become a stronger engineer by deepening my programming knowledge, building meaningful projects, and learning from new challenges. I want to combine technical skills with creativity, responsibility, and a willingness to keep improving.</p><div class="skill-chips"><span>Build</span><span>Explore</span><span>Improve</span></div></div><div class="level-icon">🚀</div>
-      </article>
+  <header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="UG. Home">UG.</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+      <span class="menu-toggle-label">Menu</span><span class="menu-icon" aria-hidden="true"></span>
+    </button>
+    <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html" aria-current="page">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-intro page-width">
+      <p class="eyebrow">About me</p>
+      <h1>A journey built<br class="desktop-break"> one level at a time.</h1>
+      <p>Every experience adds a new skill, a new perspective, or a new goal. Explore the milestones that have shaped who I am today.</p>
+    </section>
+
+    <section class="profile-note page-width">
+      <div class="profile-note-mark" aria-hidden="true">UG</div>
+      <div>
+        <h2>Unal Ganbarov</h2>
+        <p>Computer Engineering student · Lifelong learner</p>
+      </div>
+    </section>
+
+    <section class="section page-width journey-section">
+      <div class="section-heading section-heading-centered">
+        <div><p class="eyebrow">Milestones</p><h2>My Journey</h2></div>
+        <p class="section-heading-note">Choose a level to explore the experiences and learning behind it.</p>
+      </div>
+      <div class="journey-list">
+        <details class="journey-step" open>
+          <summary><span class="journey-index">01</span><span class="journey-title">The Beginning</span><span class="journey-toggle" aria-hidden="true">+</span></summary>
+          <div class="journey-content">
+            <p>I began my education at Aghdam District Secondary School No. 18, where I studied until Grade 2. I then continued at Baku Secondary School No. 258.</p>
+          </div>
+        </details>
+        <details class="journey-step">
+          <summary><span class="journey-index">02</span><span class="journey-title">Education</span><span class="journey-toggle" aria-hidden="true">+</span></summary>
+          <div class="journey-content">
+            <p>I completed Grade 11 at Baku Secondary School No. 258. I scored 659.7 in the university entrance examination (DİM) and was admitted to ADA University with a state-funded place.</p>
+            <p>I am studying Computer Engineering at ADA University and currently studying AI Programming at Code Academy.</p>
+          </div>
+        </details>
+        <details class="journey-step">
+          <summary><span class="journey-index">03</span><span class="journey-title">Skills &amp; Growth</span><span class="journey-toggle" aria-hidden="true">+</span></summary>
+          <div class="journey-content">
+            <p>I am developing my C# and Python programming skills while building my knowledge of technology. I also value problem-solving, time management, leadership, and teamwork.</p>
+          </div>
+        </details>
+        <details class="journey-step">
+          <summary><span class="journey-index">04</span><span class="journey-title">Achievements</span><span class="journey-toggle" aria-hidden="true">+</span></summary>
+          <div class="journey-content">
+            <p>My Microsoft Office certificate is one of the credentials I have earned.</p>
+            <a class="text-link" href="https://drive.google.com/file/d/1UCGAQLsxNLCtf-oxM0RLvckrXa7k2M4t/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">View Microsoft Office certificate <span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
+        <details class="journey-step">
+          <summary><span class="journey-index">05</span><span class="journey-title">The Future</span><span class="journey-toggle" aria-hidden="true">+</span></summary>
+          <div class="journey-content">
+            <p>I want to keep learning, improve my programming skills, deepen my knowledge of artificial intelligence, and continue growing academically and professionally.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section soft-section">
+      <div class="page-width">
+        <div class="section-heading">
+          <div><p class="eyebrow">Learning and practice</p><h2>Skills &amp; Growth</h2></div>
+          <p class="section-heading-note">I am continuously improving my programming skills and knowledge.</p>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card skill-card-featured"><span class="skill-category">Developing skills</span><h3>C#</h3><p>Building programming knowledge through ongoing learning and practice.</p></div>
+          <div class="skill-card skill-card-featured"><span class="skill-category">Developing skills</span><h3>Python</h3><p>Continuing to develop my programming skills and understanding.</p></div>
+          <div class="skill-card"><span class="skill-category">Interests</span><h3>Programming &amp; technology</h3></div>
+          <div class="skill-card"><span class="skill-category">Strengths</span><h3>Problem-solving</h3></div>
+          <div class="skill-card"><span class="skill-category">Strengths</span><h3>Time management</h3></div>
+          <div class="skill-card"><span class="skill-category">Strengths</span><h3>Leadership</h3></div>
+          <div class="skill-card"><span class="skill-category">Strengths</span><h3>Teamwork</h3></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section page-width interests-section">
+      <div class="section-heading">
+        <div><p class="eyebrow">Beyond my studies</p><h2>Interests &amp; Hobbies</h2></div>
+      </div>
+      <ul class="interest-list">
+        <li>Judo and wrestling</li><li>Boxing and kickboxing</li><li>Swimming and fitness</li>
+        <li>Football</li><li>Reading Sherlock Holmes stories and books</li><li>Learning Russian</li>
+        <li>Technology and programming</li><li>Financial markets and investing</li>
+      </ul>
+    </section>
+
+    <section class="future-callout">
+      <div class="page-width future-callout-inner">
+        <p class="eyebrow">Looking ahead</p>
+        <h2>Always learning,<br>always moving forward.</h2>
+        <p>My focus is on continuing to learn, growing my programming and AI knowledge, and developing academically and professionally.</p>
+        <a class="button button-primary" href="contact.html">Get in Touch <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-width footer-grid">
+      <div class="footer-intro"><a class="wordmark footer-wordmark" href="index.html">UG.</a><p class="footer-name">Unal Ganbarov</p><p>Computer Engineering · ADA University</p></div>
+      <div><h2 class="footer-title">Explore</h2><nav class="footer-navigation" aria-label="Footer navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a></nav></div>
+      <div><h2 class="footer-title">Get in touch</h2><a href="mailto:unalqenberov45@gmail.com">unalqenberov45@gmail.com</a><a href="tel:+994102221010">+994 10 222 10 10</a></div>
+      <div><h2 class="footer-title">Elsewhere</h2><a href="https://www.linkedin.com/in/unal-ganbarov-b5433a406/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/unalganbarov" target="_blank" rel="noopener noreferrer">GitHub Repository</a></div>
     </div>
-  </section>
-  <section class="section skills-section"><span class="eyebrow">MY TOOLKIT</span><h2>Skills I keep developing</h2><div class="skills-grid"><div class="skill-item"><span>Time Management</span><div class="skill-meter"><i style="width:82%"></i></div></div><div class="skill-item"><span>Leadership</span><div class="skill-meter"><i style="width:78%"></i></div></div><div class="skill-item"><span>Teamwork</span><div class="skill-meter"><i style="width:88%"></i></div></div><div class="skill-item"><span>Problem-Solving</span><div class="skill-meter"><i style="width:84%"></i></div></div></div><p class="tiny-note">The bars are visual indicators, not formal assessment scores.</p></section>
-</main>
-<footer class="site-footer site-footer-full">
-  <div class="footer-grid">
-    <div class="footer-column footer-about">
-      <a class="footer-brand" href="index.html">Unal Ganbarov<span>.</span></a>
-      <p>A personal space for my journey in technology, learning, and life. Always curious, always building.</p>
-      <p class="footer-university">Computer Engineering · ADA University</p>
-    </div>
-    <div class="footer-column">
-      <h3>Explore</h3>
-      <a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a>
-    </div>
-    <div class="footer-column">
-      <h3>Get in touch</h3>
-      <a href="mailto:unalqenberov45@gmail.com">unalqenberov45@gmail.com</a>
-      <a href="tel:+994102221010">+994 10 222 10 10</a>
-      <a href="https://www.linkedin.com/in/unal-ganbarov-b5433a406/" target="_blank" rel="noreferrer">LinkedIn</a>
-      <span>Code Academy · AI Programming</span>
-    </div>
-    <div class="footer-column footer-repository">
-      <h3>Find me online</h3>
-      <a href="https://github.com/unalganbarov" target="_blank" rel="noreferrer">GitHub Repository</a>
-      <p>Thanks for stopping by. Let’s connect and create something meaningful.</p>
-    </div>
-  </div>
-  <div class="footer-bottom"><span>© 2026 Unal Ganbarov. All rights reserved.</span><span>Designed with curiosity · Built with purpose.</span></div>
-</footer>
-<script src="assets/js/main.js"></script>
-</body></html>
+    <div class="page-width footer-bottom"><span>Unal Ganbarov</span><span>Made with curiosity.</span></div>
+  </footer>
+</body>
+</html>

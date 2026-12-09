@@ -1,48 +1,61 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Unal Ganbarov | Projects</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Projects by Unal Ganbarov, including digital logic, Hour of Code, and robotics.">
+  <title>Projects — Unal Ganbarov</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-<header class="site-header"><a class="brand" href="index.html">UG<span>.</span></a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><nav class="nav"><a href="index.html">Home</a><a href="about.html">About</a><a class="active" href="projects.html">Projects</a><a href="contact.html">Contact</a></nav></header>
-<main>
-  <section class="page-hero"><span class="eyebrow">LEARNING BY DOING</span><h1>Ideas Become Real Through Projects</h1><p>Here are three projects that helped me explore digital logic, educational programming, and robotics. Select a project image to watch its video.</p></section>
-  <section class="section projects-list">
-    <article class="project-detail" id="logic-gates"><a class="project-image video-link" href="https://youtu.be/e2l1IyYzEoA" target="_blank" rel="noreferrer" aria-label="Watch the Logic Gates project on YouTube"><img src="assets/images/project1.jpg" alt="Hands-on breadboard logic gates project"><span class="play-button">▶</span><span class="image-hint">WATCH VIDEO</span></a><div class="project-copy"><span class="eyebrow">PROJECT 01 · DIGITAL LOGIC</span><h2>Building Logic Gates on a Breadboard</h2><p>I explored digital electronics by building basic AND, OR, and NOT logic gates with a breadboard and electronic components.</p><p>Testing the circuits helped me connect Boolean logic with real hardware and understand how simple operations form the foundation of more complex digital systems. I also developed practical troubleshooting and attention-to-detail skills.</p><div class="project-tags"><span>Digital Logic</span><span>Breadboarding</span><span>Problem-Solving</span></div></div></article>
-    <article class="project-detail reverse" id="bug-arena"><a class="project-image video-link" href="https://www.youtube.com/watch?v=1fZ0Kchs5-g" target="_blank" rel="noreferrer" aria-label="Watch the MakeCode Bug Arena project on YouTube"><img src="assets/images/project2.jpg" alt="Educational activity with students"><span class="play-button">▶</span><span class="image-hint">WATCH VIDEO</span></a><div class="project-copy"><span class="eyebrow">PROJECT 02 · EDUCATIONAL TECHNOLOGY</span><h2>Teaching Children with Microsoft MakeCode — Bug Arena</h2><p>I contributed to an educational activity that introduced children to programming through Microsoft MakeCode and the Bug Arena environment.</p><p>By exploring instructions, sequences, and logical decisions, participants learned computational thinking in an interactive way. The experience strengthened my communication skills and taught me to explain technical ideas clearly.</p><div class="project-tags"><span>Microsoft MakeCode</span><span>Teaching</span><span>Computational Thinking</span></div></div></article>
-    <article class="project-detail" id="robotics"><a class="project-image video-link" href="https://youtu.be/Ssg1RiOhiVc" target="_blank" rel="noreferrer" aria-label="Watch the EV3 robotics project on YouTube"><img src="assets/images/project3.jpg" alt="Robotics team project"><span class="play-button">▶</span><span class="image-hint">WATCH VIDEO</span></a><div class="project-copy"><span class="eyebrow">PROJECT 03 · ROBOTICS &amp; PROGRAMMING</span><h2>Programming an EV3 Robot for Smooth Line Following</h2><p>I programmed a LEGO Mindstorms EV3 robot to follow a line using Microsoft MakeCode, sensors, and motor controls.</p><p>Testing and refining its movements helped me understand how sensor input, conditional logic, and motors work together. The project strengthened my practical problem-solving skills and showed how code can control a physical system.</p><div class="project-tags"><span>LEGO Mindstorms EV3</span><span>MakeCode</span><span>Robotics</span><span>Line Following</span></div></div></article>
-  </section>
-  <section class="closing-note"><span class="eyebrow">MORE TO COME</span><h2>Every project is another step forward.</h2><p>I am continuing to learn, experiment, and turn new ideas into practical work.</p></section>
-</main>
-<footer class="site-footer site-footer-full">
-  <div class="footer-grid">
-    <div class="footer-column footer-about">
-      <a class="footer-brand" href="index.html">Unal Ganbarov<span>.</span></a>
-      <p>A personal space for my journey in technology, learning, and life. Always curious, always building.</p>
-      <p class="footer-university">Computer Engineering · ADA University</p>
+  <header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="UG. Home">UG.</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+      <span class="menu-toggle-label">Menu</span><span class="menu-icon" aria-hidden="true"></span>
+    </button>
+    <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-intro page-width">
+      <p class="eyebrow">Selected work</p>
+      <h1>My Projects</h1>
+      <p>A few hands-on projects from my learning journey.</p>
+    </section>
+
+    <section class="page-width projects-grid" aria-label="Project portfolio">
+      <a class="project-card" href="https://youtu.be/e2l1IyYzEoA" target="_blank" rel="noopener noreferrer" aria-label="Watch Logic Gates project video on YouTube">
+        <div class="project-image-wrap"><img src="assets/images/logic-gates.jpg" alt="Breadboard circuit used for the logic gates project" loading="lazy"><span class="project-image-number">01</span></div>
+        <div class="project-card-copy"><span class="project-number">Digital Logic</span><h2>Logic Gates</h2><p>I built AND, OR, and NOT logic gates using a breadboard.</p><span class="card-link">Watch project video <span aria-hidden="true">↗</span></span></div>
+      </a>
+      <a class="project-card" href="https://www.youtube.com/watch?v=1fZ0Kchs5-g" target="_blank" rel="noopener noreferrer" aria-label="Watch Hour of Code project video on YouTube">
+        <div class="project-image-wrap"><img src="assets/images/hour-of-code.jpg" alt="Unal introducing children to programming" loading="lazy"><span class="project-image-number">02</span></div>
+        <div class="project-card-copy"><span class="project-number">Learning &amp; Teaching</span><h2>Hour of Code</h2><p>I introduced children to programming through Microsoft MakeCode Bug Arena.</p><span class="card-link">Watch project video <span aria-hidden="true">↗</span></span></div>
+      </a>
+      <a class="project-card" href="https://youtu.be/Ssg1RiOhiVc" target="_blank" rel="noopener noreferrer" aria-label="Watch Robotics Project video on YouTube">
+        <div class="project-image-wrap"><img src="assets/images/robotics.jpg" alt="EV3 robot used in the robotics project" loading="lazy"><span class="project-image-number">03</span></div>
+        <div class="project-card-copy"><span class="project-number">Robotics &amp; Programming</span><h2>Robotics Project</h2><p>I programmed an EV3 robot using Microsoft MakeCode to follow a black line.</p><span class="card-link">Watch project video <span aria-hidden="true">↗</span></span></div>
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-width footer-grid">
+      <div class="footer-intro"><a class="wordmark footer-wordmark" href="index.html">UG.</a><p class="footer-name">Unal Ganbarov</p><p>Computer Engineering · ADA University</p></div>
+      <div><h2 class="footer-title">Explore</h2><nav class="footer-navigation" aria-label="Footer navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a></nav></div>
+      <div><h2 class="footer-title">Get in touch</h2><a href="mailto:unalqenberov45@gmail.com">unalqenberov45@gmail.com</a><a href="tel:+994102221010">+994 10 222 10 10</a></div>
+      <div><h2 class="footer-title">Elsewhere</h2><a href="https://www.linkedin.com/in/unal-ganbarov-b5433a406/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/unalganbarov" target="_blank" rel="noopener noreferrer">GitHub Repository</a></div>
     </div>
-    <div class="footer-column">
-      <h3>Explore</h3>
-      <a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a>
-    </div>
-    <div class="footer-column">
-      <h3>Get in touch</h3>
-      <a href="mailto:unalqenberov45@gmail.com">unalqenberov45@gmail.com</a>
-      <a href="tel:+994102221010">+994 10 222 10 10</a>
-      <a href="https://www.linkedin.com/in/unal-ganbarov-b5433a406/" target="_blank" rel="noreferrer">LinkedIn</a>
-      <span>Code Academy · AI Programming</span>
-    </div>
-    <div class="footer-column footer-repository">
-      <h3>Find me online</h3>
-      <a href="https://github.com/unalganbarov" target="_blank" rel="noreferrer">GitHub Repository</a>
-      <p>Thanks for stopping by. Let’s connect and create something meaningful.</p>
-    </div>
-  </div>
-  <div class="footer-bottom"><span>© 2026 Unal Ganbarov. All rights reserved.</span><span>Designed with curiosity · Built with purpose.</span></div>
-</footer>
-<script src="assets/js/main.js"></script>
-</body></html>
+    <div class="page-width footer-bottom"><span>Unal Ganbarov</span><span>Made with curiosity.</span></div>
+  </footer>
+</body>
+</html>
